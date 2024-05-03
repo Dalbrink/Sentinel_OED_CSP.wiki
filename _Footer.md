@@ -1,3 +1,3 @@
 Kundenseite
 
-[Remediations]([Remediations](https://github.com/Dalbrink/Sentinel_OED_CSP/wiki/Remediations))
+[weqwe]([Remediations](https://github.com/Dalbrink/Sentinel_OED_CSP/wiki/Remediations))
